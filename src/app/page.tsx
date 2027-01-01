@@ -101,22 +101,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
-              <motion.div
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
-                <Link
-                  href="https://square.link/u/UO5LLWNE?src=embed"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block bg-accent hover:bg-accent/90
-  text-black font-bold px-8 py-3 rounded-full transition-all duration-200 text-lg shadow-lg shadow-accent/20"
-                >
-                  Support Little Branch
-                </Link>
-              </motion.div>
-
+            <div className="flex items-center justify-center">
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
