@@ -79,22 +79,9 @@ export default function GetInvolvedPage() {
                   <h2 className="font-display text-2xl md:text-3xl text-white">Support Little Branch</h2>
                 </div>
 
-                <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-6">
-                  Your donation directly supports our productions, artists, and accessible ticket prices. Help us continue creating bold, community-centered theater.
+                <p className="text-gray-300 text-base md:text-lg leading-relaxed">
+                  Little Branch Theater is now a nonprofit organization and is applying for 501(c)(3) tax-exempt status. We are not accepting donations at this time, but we look forward to sharing ways to give soon.
                 </p>
-
-                <div className="text-center mt-2">
-                  <motion.a
-                    href="https://square.link/u/UO5LLWNE?src=embed"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-block bg-accent hover:bg-accent/90 text-black font-bold py-3 px-6 md:px-8 rounded-full transition-all duration-200 transform hover:scale-105 shadow-lg shadow-accent/20"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    Support
-                  </motion.a>
-                </div>
               </SpotlightCard>
             </motion.div>
 
